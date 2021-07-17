@@ -8,4 +8,6 @@ The main objects of Baliza are routes. A route is a "path" that you want to foll
 
 A route can also have Checkpoints. A checkpoint is a "test" that helps you to know if you are achieving your goals or not. Checkpoints must have a date, that is when the chekpoint happens, and a result that mark if the checkpoint was or was not pass. Again, a route can have as much checkpoints as the user want.
 
-Another feature of routes is the calendar. Calendar contains the days between the start of the route and the end (if there is not end date, then the calendar is at the infinitum). 
+Another feature of routes is the calendar. Calendar contains the days between the start of the route and the end (if there is not end date, then the calendar is at the infinitum). Days can be setted like fixed days of the week (Monday, Wednesday and Friday for example) or you can also not mark specific days and just choose a day in the calendar and use the trackpoints in it.
+
+Trackpoints are the smallest unit in Baliza. Trackpoints are always inside a day and a day can have from 0 trackpoints to 32 trackpoints, which is the double of the houres that you should be active in a day.
