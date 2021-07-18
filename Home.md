@@ -14,4 +14,4 @@ Trackpoints are the smallest object in Baliza. Trackpoints are always inside a d
 
 ### Using Example
 
-Let's do an example based in a real case. Imagine you want to lose some weight, then the first thing you will do is to create a route called "loosing weight", in that route 
+Let's do an example based in a real case. Imagine you want to lose some weight, then the first thing you will do is to create a route called "loosing weight", in that route [writing...]
