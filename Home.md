@@ -14,4 +14,8 @@ Trackpoints are the smallest object in Baliza. Trackpoints are always inside a d
 
 ### Using Example
 
-Let's do an example based in a real case. Imagine you want to lose some weight, then the first thing you will do is to create a route called "loosing weight", in that route [writing...]
+Let's do an example based in a real case. Imagine you want to lose some weight, then the first thing you will do is to create a route called "loosing weight", in that route you can create some checkpoints, called "1 kg lost", "2 kg lost", "3 kg lost"... etc. At that point you can check all the days in the week as fixed days (because the normal thing is to eat everyday) and add three trackpoints per day (breakfast, lunch and dinner). 
+
+Imagine that you eat a perfect breakfast, in that case, you will check the first trackpoint as green. However, in the lunch you eat the food you had planned but then you still hungry and eat something more, in this case you will check the second checkpoint as amber. Finally at the dinner time you order fast food, well... for sure you will have to check the third trackpoint as red.
+
+When you will enter in the day view you will see the three trackpoints with the colors you checked them (green, amber and red in that order) and if you go back to the calendar view you will see the avarage color for that day based on the colors of all your trackpoints checked, in this case it would be amber.
